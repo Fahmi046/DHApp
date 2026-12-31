@@ -1,8 +1,7 @@
 {
- "id": "./",
  "name": "DHApps - Dimensi Hunian",
  "short_name": "DHApps",
- "lang": "id",
+ "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
